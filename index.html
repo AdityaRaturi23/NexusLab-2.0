@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CoResearch — Research Collaboration Platform</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="navbar">
+            <a href="#projects" class="brand"><svg width="22" height="22" viewBox="0 0 22 22"><rect x="1" y="1" width="9" height="9" rx="2" fill="#2563EB"></rect><rect x="12" y="1" width="9" height="9" rx="2" fill="#EA580C"></rect><rect x="6" y="12" width="10" height="9" rx="2" fill="#FACC15"></rect></svg><span>CoResearch</span></a>
+            <nav class="nav-links">
+                <a href="#projects" class="nav-link">My Projects</a>
+                <a href="#literature" class="nav-link">Literature Records</a>
+                <a href="#host" class="nav-link">Host a Project</a>
+            </nav>
+            <div class="profile-badge">U</div>
+        </header>
+        <main class="container">
+            <section id="projects" class="page-section">
+                <div class="section-header"><h1>MY PROJECTS</h1><p>Active quantitative research workspaces for Kalinga, Aditya, and Swaraj.</p></div>
+                <div class="card-row"><article class="card card-blue"><span class="corner-badge">HFT Quant</span><div class="fig-label">FIG 0.1</div><div class="card-svg"><svg width="84" height="56" viewBox="0 0 84 56"><rect x="8" y="30" width="12" height="20" fill="none" stroke="#FFFFFF" stroke-width="2"></rect><rect x="28" y="18" width="12" height="32" fill="none" stroke="#FFFFFF" stroke-width="2"></rect><rect x="48" y="8" width="12" height="42" fill="none" stroke="#FFFFFF" stroke-width="2"></rect><line x1="2" y1="52" x2="70" y2="52" stroke="#FFFFFF" stroke-width="2"></line></svg></div><h2>Order Book Imbalance & Microsecond Latency Modeling</h2><p>Studying short-horizon limit order book alpha signals and tick-to-trade execution latency.</p><div class="card-meta">Lead: Kalinga | Team: Kalinga, Aditya, Swaraj</div><a href="#workspace" class="card-btn">Open Workspace</a></article><article class="card card-orange"><span class="corner-badge">Systems</span><div class="fig-label">FIG 0.2</div><div class="card-svg"><svg width="84" height="56" viewBox="0 0 84 56"><polygon points="32,4 58,16 58,40 32,52 6,40 6,16" fill="none" stroke="#FFFFFF" stroke-width="2"></polygon><line x1="32" y1="28" x2="32" y2="52" stroke="#FFFFFF" stroke-width="2"></line><line x1="6" y1="16" x2="32" y2="28" stroke="#FFFFFF" stroke-width="2"></line><line x1="58" y1="16" x2="32" y2="28" stroke="#FFFFFF" stroke-width="2"></line></svg></div><h2>Low-Latency Market Data Feed Parser</h2><p>Zero-allocation C++ binary decoder for exchange multicast feeds and order book reconstruction.</p><div class="card-meta">Lead: Aditya | Team: Kalinga, Aditya, Swaraj</div><a href="#workspace" class="card-btn">Open Workspace</a></article><article class="card card-yellow"><span class="corner-badge">Quant Finance</span><div class="fig-label">FIG 0.3</div><div class="card-svg"><svg width="84" height="56" viewBox="0 0 84 56"><line x1="14" y1="42" x2="38" y2="12" stroke="#FFFFFF" stroke-width="2"></line><line x1="38" y1="12" x2="66" y2="38" stroke="#FFFFFF" stroke-width="2"></line><line x1="14" y1="42" x2="66" y2="38" stroke="#FFFFFF" stroke-width="2"></line><circle cx="14" cy="42" r="6" fill="#FFFFFF"></circle><circle cx="38" cy="12" r="6" fill="#FFFFFF"></circle><circle cx="66" cy="38" r="6" fill="#FFFFFF"></circle></svg></div><h2>Statistical Arbitrage Backtesting Engine</h2><p>Historical cointegration testing and transaction-cost modeling across correlated equity pairs.</p><div class="card-meta">Lead: Swaraj | Team: Kalinga, Aditya, Swaraj</div><a href="#workspace" class="card-btn">Open Workspace</a></article></div>
+            </section>
+            <section id="workspace" class="page-section">
+                <div class="section-header"><h1>Order Book Imbalance & Microsecond Latency Modeling</h1><p>Project Workspace — Team Roster, Experimental Catalogue, Timeline, and Task Recorder.</p></div>
+                <div class="panel">
+                    <h2>Team Members</h2>
+                    <div class="team-row">
+                        <div class="member-box">
+                            <div class="avatar card-blue">KP</div>
+                            <div>
+                                <div class="member-name">Kalinga</div>
+                                <div class="member-role">Lead</div>
+                            </div>
+                        </div>
+                        <div class="member-box">
+                            <div class="avatar card-orange">AD</div>
+                            <div>
+                                <div class="member-name">Aditya</div>
+                                <div class="member-role">Systems Researcher</div>
+                            </div>
+                        </div>
+                        <div class="member-box">
+                            <div class="avatar card-yellow">SW</div>
+                            <div>
+                                <div class="member-name">Swaraj</div>
+                                <div class="member-role">Quant Researcher</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="workspace-row">
+                    <div class="panel workspace-col">
+                        <h2>Experimental Catalogue</h2>
+                        <div class="exp-card">
+                            <div class="exp-meta">Exp 01 | Nov 12, 2026 | Kalinga</div>
+                            <h3>L2 Order Book Snapshot Parser</h3>
+                            <p>Parsed 5M NASDAQ ITCH ticks into 10-level bid/ask arrays with zero dropped packets.</p>
+                        </div>
+                        <div class="exp-card">
+                            <div class="exp-meta">Exp 02 | Nov 18, 2026 | Aditya</div>
+                            <h3>Lock-Free Ring Buffer Latency Test</h3>
+                            <p>Measured 11.4 microsecond p99 tick-to-trade processing time on pinned CPU cores.</p>
+                        </div>
+                        <div class="exp-card">
+                            <div class="exp-meta">Exp 03 | Nov 25, 2026 | Swaraj</div>
+                            <h3>Imbalance Ratio Signal Backtest</h3>
+                            <p>Achieved 58.6% directional hit rate over 100ms horizons on liquid equity pairs.</p>
+                        </div>
+                        <form class="inline-form" action="#workspace">
+                            <h3>Add Experiment Record</h3>
+                            <div class="form-row">
+                                <div class="form-group"><label for="exp-title">Experiment Title</label><input type="text" id="exp-title" placeholder="e.g., Queue Position Fill Test" required=""></div>
+                                <div class="form-group"><label for="exp-date">Date</label><input type="date" id="exp-date" required=""></div>
+                            </div>
+                            <div class="form-group"><label for="exp-obs">Observation</label><textarea id="exp-obs" rows="2" placeholder="Key metrics and findings..." required=""></textarea></div>
+                            <button type="submit" class="submit-btn">Log Experiment</button>
+                        </form>
+                    </div>
+                    <div class="panel workspace-col">
+                        <h2>Project Timeline</h2>
+                        <div class="timeline">
+                            <div class="timeline-box">
+                                <div class="timeline-date">Nov 12, 2026</div>
+                                <h3>Exp 01 Logged — Snapshot Parser</h3>
+                                <p class="subtitle">Completed L2 order book ingestion pipeline (Kalinga).</p>
+                            </div>
+                            <div class="timeline-box">
+                                <div class="timeline-date">Nov 18, 2026</div>
+                                <h3>Exp 02 Logged — Ring Buffer Benchmark</h3>
+                                <p class="subtitle">Reduced p99 tick-to-trade latency under 12 microseconds (Aditya).</p>
+                            </div>
+                            <div class="timeline-box">
+                                <div class="timeline-date">Nov 25, 2026</div>
+                                <h3>Exp 03 Logged — Imbalance Backtest</h3>
+                                <p class="subtitle">Validated short-horizon alpha signal stability (Swaraj).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="panel">
+                    <h2>Task Recorder</h2>
+                    <div class="task-list">
+                        <div class="task-item"><label class="task-label"><input type="checkbox" checked=""><span>Clean raw ITCH tick dataset for Q4 equities</span></label><span class="task-date">Due: Dec 02, 2026</span></div>
+                        <div class="task-item"><label class="task-label"><input type="checkbox"><span>Benchmark lock-free queue under burst order cancellations</span></label><span class="task-date">Due: Dec 06, 2026</span></div>
+                        <div class="task-item"><label class="task-label"><input type="checkbox"><span>Compile final latency comparison charts for faculty review</span></label><span class="task-date">Due: Dec 10, 2026</span></div>
+                    </div>
+                    <form class="inline-form" action="#workspace">
+                        <h3>Add New Task</h3>
+                        <div class="form-row">
+                            <div class="form-group"><label for="task-title">Task Title</label><input type="text" id="task-title" placeholder="e.g., Verify spread impact across NYSE ticks" required=""></div>
+                            <div class="form-group"><label for="task-due">Due Date</label><input type="date" id="task-due" required=""></div>
+                        </div>
+                        <button type="submit" class="submit-btn">Add Task</button>
+                    </form>
+                </div>
+            </section>
+            <section id="literature" class="page-section">
+                <div class="section-header"><h1>Literature Records</h1><p>Foundational HFT quantitative finance papers and shared team references.</p></div>
+                <div class="card-row"><article class="card card-blue"><span class="corner-badge">2014</span><h2>The Price Impact of Order Book Events</h2><p>Demonstrates a linear relationship between order flow imbalance and short-term price changes.</p><div class="card-meta">Cont, Kukanov & Stoikov — Journal of Financial Econometrics</div></article><article class="card card-orange"><span class="corner-badge">2015</span><h2>Algorithmic and High-Frequency Trading</h2><p>Stochastic control models for optimal execution, market making, and limit order book dynamics.</p><div class="card-meta">Cartea, Jaimungal & Penalva — Cambridge University Press</div></article><article class="card card-yellow"><span class="corner-badge">2013</span><h2>High Frequency Trading and the New Market Makers</h2><p>Empirical study of how high-frequency market makers supply liquidity across fragmented venues.</p><div class="card-meta">Albert J. Menkveld — Journal of Financial Markets</div></article></div>
+                <div class="form-card">
+                    <div class="accent-strip">
+                        <div class="strip-blue"></div>
+                        <div class="strip-orange"></div>
+                        <div class="strip-yellow"></div>
+                    </div>
+                    <div class="form-body">
+                        <h2>Upload Paper</h2>
+                        <form action="#literature">
+                            <div class="form-row">
+                                <div class="form-group"><label for="paper-title">Paper Title</label><input type="text" id="paper-title" placeholder="e.g., Optimal High-Frequency Market Making" required=""></div>
+                                <div class="form-group"><label for="paper-author">Author</label><input type="text" id="paper-author" placeholder="e.g., Avellaneda & Stoikov" required=""></div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group"><label for="paper-year">Publication Year</label><input type="text" id="paper-year" placeholder="e.g., 2008" required=""></div>
+                                <div class="form-group"><label for="paper-doi">DOI / URL</label><input type="url" id="paper-doi" placeholder="https://doi.org/..." required=""></div>
+                            </div>
+                            <div class="form-group"><label for="paper-summary">Summary</label><textarea id="paper-summary" rows="3" placeholder="Brief summary of the methodology and results..." required=""></textarea></div>
+                            <button type="submit" class="submit-btn">Upload Paper</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+            <section id="host" class="page-section">
+                <div class="section-header"><h1>Host a Project</h1><p>Start a new research collaboration workspace and invite teammates by User ID.</p></div>
+                <div class="form-card form-centered">
+                    <div class="accent-strip">
+                        <div class="strip-blue"></div>
+                        <div class="strip-orange"></div>
+                        <div class="strip-yellow"></div>
+                    </div>
+                    <div class="form-body">
+                        <h2>Create Research Workspace</h2>
+                        <form action="#projects">
+                            <div class="form-group"><label for="host-title">Project Title</label><input type="text" id="host-title" placeholder="e.g., Cross-Exchange Latency Arbitrage" required=""></div>
+                            <div class="form-group"><label for="host-domain">Domain</label><select id="host-domain"><option value="hft-quant">HFT Quant</option><option value="systems">Low-Latency Systems</option><option value="quant-finance">Quant Finance</option></select></div>
+                            <div class="form-group"><label for="host-desc">Description</label><textarea id="host-desc" rows="4" placeholder="Outline the research objective, dataset, and milestones..." required=""></textarea></div>
+                            <div class="form-group"><label for="host-members">Teammate User IDs</label><input type="text" id="host-members" placeholder="@kalinga, @aditya, @swaraj" required=""></div>
+                            <button type="submit" class="submit-btn">Create Project</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">CoResearch</footer>
+    </body>
+</html>
